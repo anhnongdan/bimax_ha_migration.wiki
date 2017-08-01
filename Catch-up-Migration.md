@@ -4,4 +4,4 @@ Some things need Attention:
 -> need to upgrade first and then move the table
 2. For docker exec when need input use flow.sh run (instead of r)
 -> flow.sh r db1_ mysql -A pw1 < mysql.sql 
-
+3. Site ts_created need to be adjust with the date ranges imported.
