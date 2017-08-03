@@ -1,4 +1,6 @@
 Some things need Attention:
+**Quality: backup process must not make change in DB, restore process must not damage the backed-up data and can be run multiple time without error.** 
+
 1. Update of major version include the major Plugin Updates 
 -> So simply moving the archive table only gives core metric,
 -> The blob table contain archives for plugins
